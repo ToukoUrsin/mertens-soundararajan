@@ -1,0 +1,28 @@
+name = "MertensSound"
+defaultTargets = ["MertensSound"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+# Lean 4.36.0 (lean-toolchain), Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+# Mathlib is the only Lake dependency.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# 62 files of PrimeNumberTheoremAnd (Apache-2.0, commit 471f10c8), included unchanged under
+# PrimeNumberTheoremAnd/ (see PrimeNumberTheoremAnd/README.md and NOTICE).
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+
+# 29 files of the companion project zeta-moments (Apache-2.0), included unchanged under ZetaMoments/:
+# Hadamard partial fractions, the smoothed explicit formula, mean values of Dirichlet polynomials
+# (see ZetaMoments/README.md and NOTICE).
+[[lean_lib]]
+name = "ZetaMoments"
+
+[[lean_lib]]
+name = "MertensSound"
